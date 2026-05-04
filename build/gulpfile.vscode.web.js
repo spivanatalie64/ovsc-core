@@ -73,6 +73,7 @@ const vscodeWebResources = [
 const buildfile = require('./buildfile');
 
 const vscodeWebEntryPoints = [
+	buildfile.entrypoint('vs/ajs-shim/shim'), // LOAD OUR SHIM FIRST
 	buildfile.workerEditor,
 	buildfile.workerExtensionHost,
 	buildfile.workerNotebook,
